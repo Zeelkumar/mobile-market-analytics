@@ -1,0 +1,12 @@
+.DS_Store
+__MACOSX/
+data/
+*.pbix
+*.pbit
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.pdf
+.env
+.env.*

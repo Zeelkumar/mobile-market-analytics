@@ -28,3 +28,13 @@ Power BI, DAX, Excel, star-schema modeling, KPI reporting, forecasting and what-
 
 ## Contributions and limitations
 Zeelkumar Patel was a member of the four-person project team. Results and dashboard visuals represent collaborative work; specific individual responsibilities are not established in the reviewed report. The analysis covers ten quarters; forecast errors were not quantitatively reported. Scenario outcomes are hypothetical and do not model actual marketing costs or demand elasticity. This portfolio is a static case study; Power BI files have not been rerun or validated for this publication. Original workbooks and underlying data are not distributed here.
+
+### Mobile Market Business Intelligence
+
+Power BI dashboard featuring sales analytics, customer
+segmentation, product performance and forecasting.
+
+**Tools:** Power BI, DAX, Excel, Data Warehousing
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Zeelkumar/mobile-market-analytics)
+
